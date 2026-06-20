@@ -2,7 +2,7 @@
 
 A simple Node.js project to understand the fundamentals of **Event-Driven Architecture** and the **EventEmitter** class from the built-in `events` module.
 
-## 📚 Concepts Covered
+##  Concepts Covered
 
 * Event-Driven Architecture
 * EventEmitter Class
@@ -16,7 +16,7 @@ A simple Node.js project to understand the fundamentals of **Event-Driven Archit
 
 ---
 
-## 🚀 What is Event-Driven Architecture?
+##  What is Event-Driven Architecture?
 
 Event-driven architecture means:
 
@@ -26,7 +26,7 @@ Node.js heavily relies on an asynchronous event-driven architecture, where objec
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 * Node.js
 * Built-in `events` module
@@ -34,7 +34,7 @@ Node.js heavily relies on an asynchronous event-driven architecture, where objec
 
 ---
 
-## 📂 Examples Included
+##  Examples Included
 
 ### Basic EventEmitter
 
@@ -90,13 +90,7 @@ Features:
 * User leaves the chat
 * Prevents inactive users from sending messages
 
-### Events Used
 
-| Event     | Description                           |
-| --------- | ------------------------------------- |
-| `join`    | Triggered when a user joins           |
-| `message` | Triggered when a user sends a message |
-| `leave`   | Triggered when a user leaves          |
 
 ---
 
@@ -140,19 +134,7 @@ Required Action is Performed
 
 ---
 
-## Learning Outcomes
 
-By completing this project, I understood:
-
-* How Node.js follows an event-driven architecture.
-* How the EventEmitter class works internally.
-* Difference between emitting events and handling events.
-* Publisher-Subscriber model.
-* Class inheritance with EventEmitter.
-* Building loosely coupled systems using events.
-* Implementing a simple chat room using custom events.
-
----
 
 ## Run Locally
 
@@ -182,6 +164,4 @@ node filename.js
 * Events Module
 * EventEmitter API
 
----
 
-⭐ Built while learning Node.js fundamentals and Event-Driven Architecture.
